@@ -1,0 +1,19 @@
+text,category
+"During planning meetings my team lead dismisses my suggestions before discussing them.",workplace_conflict
+"A coworker keeps blaming me for delays caused by their incomplete work.",workplace_conflict
+"My supervisor criticizes my performance in front of the entire team.",workplace_conflict
+"The salary offer is lower than the compensation range discussed with the recruiter.",salary_negotiation
+"My responsibilities have increased but my monthly pay has stayed the same.",salary_negotiation
+"I want to request a salary review based on the results I delivered this year.",salary_negotiation
+"The company informed me that another applicant was selected for the summer internship.",internship_rejection
+"I cleared the first interview round but did not receive an internship offer.",internship_rejection
+"Several companies have declined my applications for student internship positions.",internship_rejection
+"I enjoy data analysis and backend development but cannot decide which career path to follow.",career_confusion
+"I am unsure whether to pursue higher studies or begin working after graduation.",career_confusion
+"I have several interests but no clear direction for choosing my first job.",career_confusion
+"My voice shakes when an interviewer asks me an unexpected question.",interview_anxiety
+"I understand technical concepts but panic when I have to explain them aloud.",interview_anxiety
+"I struggle to stay calm during live coding interviews.",interview_anxiety
+"New urgent assignments arrive before I can finish the tasks already assigned to me.",workload_problem
+"My working hours regularly extend beyond the schedule agreed with my employer.",workload_problem
+"I am responsible for too many tasks and keep missing their deadlines.",workload_problem

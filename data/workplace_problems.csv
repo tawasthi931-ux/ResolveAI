@@ -1,0 +1,170 @@
+text,category
+My manager always shouts at me,workplace_conflict
+I have disagreements with my team members,workplace_conflict
+I want to ask my manager for a salary increase,salary_negotiation
+My salary is lower than expected,salary_negotiation
+I was rejected after my internship interview,internship_rejection
+I did not get selected for the internship,internship_rejection
+I am confused about choosing my career path,career_confusion
+I don't know which career to choose,career_confusion
+I feel nervous before my job interview,interview_anxiety
+I am afraid of answering interview questions,interview_anxiety
+My manager gives me too much work,workload_problem
+I cannot complete all my assigned tasks,workload_problem
+My supervisor speaks rudely to me,workplace_conflict
+I have frequent arguments with my coworkers,workplace_conflict
+My manager does not respect my opinions,workplace_conflict
+How should I negotiate a better salary,salary_negotiation
+I want to discuss my salary with HR,salary_negotiation
+How can I request a pay raise professionally,salary_negotiation
+I got rejected from the company internship,internship_rejection
+My internship application was unsuccessful,internship_rejection
+I failed my internship selection process,internship_rejection
+I am unsure about my future career,career_confusion
+I cannot decide between two career options,career_confusion
+I need guidance to select a career,career_confusion
+I get anxious during job interviews,interview_anxiety
+I lose confidence when interviewers ask questions,interview_anxiety
+I feel stressed about my upcoming interview,interview_anxiety
+My workload is becoming difficult to manage,workload_problem
+I have more tasks than I can finish,workload_problem
+My job responsibilities are overwhelming,workload_problem
+My manager takes credit for my work in team meetings,workplace_conflict
+My coworker constantly interrupts me during discussions,workplace_conflict
+I disagree with my team leader about how tasks should be handled,workplace_conflict
+My current salary does not match the responsibilities of my role,salary_negotiation
+How should I negotiate a better salary during my appraisal,salary_negotiation
+I was rejected after completing my internship interview,internship_rejection
+The company selected another candidate for the internship position,internship_rejection
+I keep getting rejected when applying for internships,internship_rejection
+I am confused about whether to choose software development or data science,career_confusion
+I do not know which technical skill I should learn for my career,career_confusion
+I am unsure whether I should pursue higher studies or find a job,career_confusion
+I feel nervous whenever an interviewer asks me technical questions,interview_anxiety
+I forget answers because I become stressed during interviews,interview_anxiety
+I lack confidence when speaking in front of interviewers,interview_anxiety
+My manager assigns more tasks than I can complete in a day,workload_problem
+I regularly have to work overtime to finish my assigned tasks,workload_problem
+I am struggling to manage multiple deadlines at work,workload_problem
+I want to discuss my compensation with HR because my salary is below the market rate,salary_negotiation
+My colleague blames me for mistakes that they made,workplace_conflict
+My manager ignores my suggestions during team discussions,workplace_conflict
+I am having difficulty communicating with my coworkers,workplace_conflict
+I received a job offer but want to negotiate a higher salary,salary_negotiation
+I have gained new skills and want to request a pay raise,salary_negotiation
+How can I explain my salary expectations to a recruiter,salary_negotiation
+I completed an internship assessment but did not get selected,internship_rejection
+I am disappointed because I was not shortlisted for an internship,internship_rejection
+I have applied to many internship positions without success,internship_rejection
+I am confused about choosing between a job and a master's degree,career_confusion
+I enjoy programming but cannot decide which career path to follow,career_confusion
+I need guidance to select a suitable technology career,career_confusion
+I get very anxious when I have to introduce myself in an interview,interview_anxiety
+I am afraid of giving incorrect answers during placement interviews,interview_anxiety
+My hands shake when I attend an important job interview,interview_anxiety
+I cannot complete all my office tasks within the given deadlines,workload_problem
+My workload has increased and I am unable to maintain work life balance,workload_problem
+I have too many projects assigned at the same time,workload_problem
+My team member speaks rudely to me whenever we discuss project work,workplace_conflict
+My supervisor does not listen when I explain problems at work,workplace_conflict
+I feel uncomfortable because my coworker constantly criticizes me,workplace_conflict
+I have another offer and want to negotiate my current salary,salary_negotiation
+My experience and responsibilities have increased but my pay has not,salary_negotiation
+I want to prepare arguments before discussing a raise with my manager,salary_negotiation
+The internship company rejected my application without an interview,internship_rejection
+I passed the first internship round but failed the technical round,internship_rejection
+I feel discouraged after receiving another internship rejection email,internship_rejection
+I am not sure whether artificial intelligence or web development is right for me,career_confusion
+I have several career interests and cannot decide which one to pursue,career_confusion
+I need help deciding what skills will improve my job opportunities,career_confusion
+I become blank when the interviewer asks me unexpected questions,interview_anxiety
+I worry too much about failing my upcoming placement interview,interview_anxiety
+I feel scared while explaining my projects to the interview panel,interview_anxiety
+My manager keeps assigning urgent work even when I am already busy,workload_problem
+I struggle to finish my daily tasks because there is too much work,workload_problem
+I am exhausted because I have been working long hours every day,workload_problem
+My manager and I have different opinions about my project responsibilities,workplace_conflict
+My coworker refuses to cooperate with me on team assignments,workplace_conflict
+I feel that my manager treats some employees unfairly,workplace_conflict
+I want to negotiate my starting salary before accepting the job offer,salary_negotiation
+How do I respond when a recruiter offers less salary than I expected,salary_negotiation
+I want to request a salary revision based on my recent achievements,salary_negotiation
+I was rejected from an internship even though I prepared very well,internship_rejection
+I did not receive an internship offer after my final interview,internship_rejection
+I am finding it difficult to get my first internship opportunity,internship_rejection
+I cannot decide whether to prepare for government jobs or private jobs,career_confusion
+I am unsure whether to become a data analyst or an AI engineer,career_confusion
+I do not know which career option matches my interests and abilities,career_confusion
+I lose confidence when I cannot solve coding questions in interviews,interview_anxiety
+I feel nervous while answering HR questions during placement interviews,interview_anxiety
+I keep thinking about my interview mistakes after the interview ends,interview_anxiety
+My team expects me to complete several tasks with unrealistic deadlines,workload_problem
+I am unable to focus because I have too many work responsibilities,workload_problem
+My assigned work keeps increasing without additional support,workload_problem
+I feel my manager does not respect my opinions during meetings,workplace_conflict
+My colleague creates unnecessary arguments whenever we work together,workplace_conflict
+I want to resolve a disagreement with my team leader professionally,workplace_conflict
+I believe my performance deserves a better salary than I currently receive,salary_negotiation
+I want to negotiate benefits along with my offered salary,salary_negotiation
+My employer offered a salary below the amount I mentioned during the interview,salary_negotiation
+I received an internship rejection and want to understand how to improve,internship_rejection
+I was not selected for the internship despite having relevant technical skills,internship_rejection
+I am struggling to find an internship related to my field of study,internship_rejection
+I am confused about whether to focus on placements or prepare for competitive exams,career_confusion
+I have learned multiple technologies but cannot decide which career to pursue,career_confusion
+I need help choosing a specialization for my future career,career_confusion
+I become extremely nervous when I have to answer questions in front of a panel,interview_anxiety
+I keep worrying that I will fail my upcoming technical interview,interview_anxiety
+I struggle to speak clearly because I feel anxious during interviews,interview_anxiety
+I am unable to manage my workload because several tasks are due on the same day,workload_problem
+My manager expects me to finish extra assignments without extending deadlines,workload_problem
+I feel overwhelmed because I have more responsibilities than I can handle,workload_problem
+I want to discuss a salary raise with my manager,salary_negotiation
+My manager and I need to discuss my compensation increase,salary_negotiation
+I want to negotiate a better pay package with my employer,salary_negotiation
+I deserve a salary increase based on my recent performance,salary_negotiation
+I am preparing to ask HR for a higher salary,salary_negotiation
+My manager offered me a raise and I want to discuss the amount,salary_negotiation
+I received an internship rejection and want feedback on my application,internship_rejection
+The company rejected my internship application and I want to improve,internship_rejection
+I was not selected for the internship and need advice for next time,internship_rejection
+I failed my internship selection process and want to learn from it,internship_rejection
+I received a rejection email after applying for an internship,internship_rejection
+How can I improve my skills after being rejected for an internship,internship_rejection
+My manager keeps giving me additional tasks without asking about my current workload,workload_problem
+I am struggling because my supervisor assigns too many responsibilities,workload_problem
+I cannot complete my work because my daily task list is too long,workload_problem
+I have multiple deadlines and cannot manage all my assigned projects,workload_problem
+I feel exhausted because I have to handle too many tasks every day,workload_problem
+My workload is affecting my ability to complete tasks properly,workload_problem
+My team leader and I frequently disagree about project decisions,workplace_conflict
+I have a serious disagreement with my coworker about our responsibilities,workplace_conflict
+My manager and I have different opinions about how the team should work,workplace_conflict
+My colleague refuses to cooperate and creates arguments during projects,workplace_conflict
+I feel disrespected when my supervisor dismisses my opinions,workplace_conflict
+I am facing communication problems with my team leader,workplace_conflict
+"I am assigned three projects but there are not enough hours to complete them",workload_problem
+"My daily responsibilities take much longer than my available working hours",workload_problem
+"I have to handle several urgent assignments simultaneously",workload_problem
+"The number of tasks assigned to me is more than one person can reasonably finish",workload_problem
+"I keep missing deadlines because my task list is too large",workload_problem
+"I regularly stay late at the office just to finish pending assignments",workload_problem
+"My current workload leaves me with no time to complete unexpected tasks",workload_problem
+"I am responsible for multiple projects with overlapping submission dates",workload_problem
+"My assigned duties have increased significantly without reducing my existing tasks",workload_problem
+"I cannot finish my work during normal office hours because there is too much to do",workload_problem
+"My schedule is overloaded with back to back tasks throughout the day",workload_problem
+"I am falling behind because the amount of assigned work exceeds my capacity",workload_problem
+
+"My colleague publicly blames me during meetings for problems I did not cause",workplace_conflict
+"My supervisor dismisses my concerns whenever I try to discuss an issue",workplace_conflict
+"My teammate refuses to share important project information with me",workplace_conflict
+"My manager criticizes my work in a disrespectful manner in front of others",workplace_conflict
+"My coworker and I repeatedly argue about decisions during team meetings",workplace_conflict
+"My team leader gives my ideas to another employee without acknowledging me",workplace_conflict
+"My colleague makes insulting comments whenever we discuss our project",workplace_conflict
+"My supervisor treats my feedback as unimportant and refuses to listen",workplace_conflict
+"My coworker deliberately creates misunderstandings between team members",workplace_conflict
+"My manager and I cannot agree on how responsibilities should be divided",workplace_conflict
+"My teammate refuses to cooperate and argues whenever I ask for assistance",workplace_conflict
+"I feel disrespected because my manager regularly interrupts me while speaking",workplace_conflict
