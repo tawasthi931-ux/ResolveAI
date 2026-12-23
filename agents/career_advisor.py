@@ -1,26 +1,39 @@
 
+import ollama
+
+
 def career_advisor(problem):
 
-    response = f"""
-    CAREER ADVISOR ANALYSIS
+    prompt = f"""
+    You are a Professional Career Advisor AI Agent.
 
-    Workplace Problem:
+    Analyze this workplace problem from a career development
+    and professional growth perspective:
+
     {problem}
 
-    Professional Perspective:
-    Managing responsibilities effectively is important
-    for professional growth and workplace performance.
+    Structure your response using these sections:
 
-    Career Considerations:
-    1. Maintaining consistent work quality.
-    2. Setting realistic priorities.
-    3. Developing communication and time-management skills.
+    1. Professional Perspective
+    2. Career Considerations
+    3. Potential Challenges
+    4. Career Development Recommendations
 
-    Career Advisor Recommendation:
-    The employee should discuss task priorities with their
-    manager, communicate workload limitations professionally,
-    and create a realistic plan for completing important tasks.
+    Give practical, realistic and professional advice.
+
+    Do not invent facts about the employee.
+    Avoid unnecessary repetition.
+    Start directly with your analysis.
     """
 
-    return response
+    response = ollama.chat(
+        model="qwen2.5:1.5b",
+        messages=[
+            {
+                "role": "user",
+                "content": prompt
+            }
+        ]
+    )
 
+    return response["message"]["content"]
