@@ -1,10 +1,12 @@
+
 import pickle
-from clarification import ask_clarification, ask_followup
+from utils.clarification import ask_clarification, ask_followup
 
 
 # 1. Load trained ML model
 with open("models/classifier.pkl", "rb") as file:
     model = pickle.load(file)
+
 
 # 2. Load TF-IDF vectorizer
 with open("models/vectorizer.pkl", "rb") as file:
@@ -28,86 +30,78 @@ def predict_problem(problem):
     return prediction, confidence, results
 
 
-# 4. Take original user input
-problem = input("Enter your workplace problem: ")
+# 4. Main function for coordinator integration
+def analyze_problem(problem):
 
+    # Keep the original problem
+    combined_problem = problem
 
-# 5. Initial prediction
-prediction, confidence, results = predict_problem(problem)
+    # Initial prediction
+    prediction, confidence, results = predict_problem(combined_problem)
 
-print("\n===== CATEGORY PROBABILITIES =====")
+    print("\n===== CATEGORY PROBABILITIES =====")
 
-for category, probability in results:
-    print(f"{category}: {probability * 100:.2f}%")
-
-print("\n===== INITIAL PREDICTION =====")
-print("Predicted category:", prediction)
-print(f"Prediction probability: {confidence:.2f}%")
-
-
-# 6. Check whether clarification is required
-if confidence < 70:
-
-    print("\nResolveAI needs more information.")
-
-    # First clarification
-    answers = ask_clarification()
-
-    # Combine all information
-    combined_problem = (
-        problem + " " +
-        answers["selected_category"].replace("_", " ") + " " +
-        answers["problem_details"] + " " +
-        answers["impact"]
-    )
-
-    # 7. Updated prediction
-    new_prediction, new_confidence, new_results = predict_problem(
-        combined_problem
-    )
-
-    print("\n===== UPDATED CATEGORY PROBABILITIES =====")
-
-    for category, probability in new_results:
+    for category, probability in results:
         print(f"{category}: {probability * 100:.2f}%")
 
-    print("\n===== UPDATED PREDICTION =====")
-    print("Predicted category:", new_prediction)
-    print(f"Prediction probability: {new_confidence:.2f}%")
+    print("\n===== INITIAL PREDICTION =====")
+    print("Predicted category:", prediction)
+    print(f"Prediction probability: {confidence:.2f}%")
 
-    if new_prediction == answers["selected_category"]:
-        print("\nUser selection and ML prediction match.")
-    else:
-        print("\nUser selection and ML prediction do not match.")
+    # 5. Check whether clarification is required
+    if confidence < 70:
 
-    # 8. Ask one follow-up if still below threshold
-    if new_confidence < 70:
+        print("\nResolveAI needs more information.")
 
-        print("\nResolveAI is still uncertain.")
+        # First clarification
+        answers = ask_clarification()
 
-        followup_answer = ask_followup(
-            answers["selected_category"]
+        # Combine all information
+        combined_problem = (
+            problem + " " +
+            answers["selected_category"].replace("_", " ") + " " +
+            answers["problem_details"] + " " +
+            answers["impact"]
         )
 
-        final_problem = combined_problem + " " + followup_answer
+        # Updated prediction
+        prediction, confidence, results = predict_problem(combined_problem)
 
-        # Final prediction
-        final_prediction, final_confidence, final_results = predict_problem(
-            final_problem
-        )
+        print("\n===== UPDATED CATEGORY PROBABILITIES =====")
 
-        print("\n===== FINAL CATEGORY PROBABILITIES =====")
-
-        for category, probability in final_results:
+        for category, probability in results:
             print(f"{category}: {probability * 100:.2f}%")
 
-        print("\n===== FINAL PREDICTION =====")
-        print("Predicted category:", final_prediction)
-        print(f"Prediction probability: {final_confidence:.2f}%")
+        print("\n===== UPDATED PREDICTION =====")
+        print("Predicted category:", prediction)
+        print(f"Updated probability: {confidence:.2f}%")
 
-    else:
-        print("\nUpdated prediction is above the chosen threshold.")
+        if prediction == answers["selected_category"]:
+            print("\nUser selection and ML prediction match.")
+        else:
+            print("\nUser selection and ML prediction do not match.")
 
-else:
+        # 6. Ask one follow-up if still below threshold
+        if confidence < 70:
 
-    print("\nInitial prediction is above the chosen threshold.")
+            print("\nResolveAI is still uncertain.")
+
+            followup_answer = ask_followup(
+                answers["selected_category"]
+            )
+
+            combined_problem += " " + followup_answer
+
+            # Final prediction
+            prediction, confidence, results = predict_problem(combined_problem)
+
+            print("\n===== FINAL CATEGORY PROBABILITIES =====")
+
+            for category, probability in results:
+                print(f"{category}: {probability * 100:.2f}%")
+
+            print("\n===== FINAL PREDICTION =====")
+            print("Predicted category:", prediction)
+            print(f"Final probability: {confidence:.2f}%")
+
+    return combined_problem, prediction, confidence
